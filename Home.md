@@ -6,7 +6,7 @@ The preliminary prototype is described in this document is based on these archit
 ## Crest data model
 The relational model is illustrated below:
 
-![data model](https://github.com/HSF/Crest/blob/master/wiki/images/Relational_crest.pdf)
+![data model](https://github.com/HSF/Crest/blob/master/wiki/images/Relational_crest.png)
 
 ## Crest architecture
 The Crest architecture consists in a multi-tier model service, exposing a REST api to manage conditions data files that are stored in a relational DB (further storage technologies can be implemented). The Crest server provides the full set of management functions to interact with the backend (where conditions data and metadata are stored) and exposes them via a pure REST API. Disentangling the details of how to manage the resources from the client allows a big simplification of the client layer, and gives more flexibility to move to different backend implementations.
