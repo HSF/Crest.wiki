@@ -13,3 +13,7 @@ The Crest architecture consists in a multi-tier model service, exposing a REST a
 
 In the picture below we show the Crest server architecture and a possible deployment model, reusing the caching components which have been deployed until today in ATLAS and CMS experiments.
 
+![crest architecture](https://github.com/HSF/Crest/blob/master/wiki/images/crest-architecture.png)
+
+## Crest API
+The Crest API (i.e. the low level REST API allowing to interact with the backend system via the server) has been defined with the help of CMS experience. The API is described using swagger OpenApi specifications so that we can profit of existing tools to generate part of the low level software libraries for the client and the server side. The JSON files describing the API are included in the project under the repository swagger_schemas. They contain on one side the specification for the methods (the URLs) and their parameters, and on the other a description of the request and response Body.
